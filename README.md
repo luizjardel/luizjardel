@@ -34,9 +34,9 @@
 
 <p align="center">
   <a href="https://github.com/luizjardel">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=luizjardel&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF&icon_color=1C4FD8&border_radius=10" alt="GitHub Stats" />
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=luizjardel&show_icons=true&hide_border=true&bg_color=000000&title_color=1C4FD8&text_color=FFFFFF&icon_color=1C4FD8&border_radius=10" alt="GitHub Stats" />
   </a>
-  <img height="180em" src="https://streak-stats.demolab.com/?user=luizjardel&hide_border=true&background=0D1117&ring=1C4FD8&fire=1C4FD8&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" alt="GitHub Streak" />
+  <img height="180em" src="https://streak-stats.demolab.com/?user=luizjardel&hide_border=true&background=000000&ring=1C4FD8&fire=1C4FD8&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FFFFFF" alt="GitHub Streak" />
 </p>
 
 <p align="center">
